@@ -15,6 +15,35 @@ Detection is done entirely from the AST (no external linters), so every language
 goes through one code path. Adding a language means writing a single
 `LanguageSpec` (see `src/refract/languages/`).
 
+## Publication
+
+refract is described in a paper accepted at the
+**Asia-Pacific Software Engineering Conference (APSEC 2026)**, Bali, Indonesia,
+7–10 December 2026:
+
+> **Refract: AST-guided context and automatic verification for LLM-based code
+> smell refactoring**
+>
+> Maulvi Ziadinda Maulana¹, Agung Dewandaru¹, Christoph Treude², Henry Edison³
+>
+> ¹ Institut Teknologi Bandung · ² Singapore Management University ·
+> ³ Blekinge Institute of Technology
+
+If you use refract in your research, please cite:
+
+```bibtex
+@inproceedings{maulana2026refract,
+  title     = {Refract: AST-guided context and automatic verification for LLM-based code smell refactoring},
+  author    = {Maulana, Maulvi Ziadinda and Dewandaru, Agung and Treude, Christoph and Edison, Henry},
+  booktitle = {Asia-Pacific Software Engineering Conference (APSEC)},
+  address   = {Bali, Indonesia},
+  year      = {2026},
+  note      = {To appear}
+}
+```
+
+Page numbers and DOI will be added once the proceedings are published.
+
 ## Requirements
 
 - Python 3.12+
